@@ -1,0 +1,7 @@
+v 0.1.0
+
+d x13adjust package
+
+d Stata wrapper for the U.S. Census Bureau X-13ARIMA-SEATS seasonal adjustment program.
+
+p x13adjust Stata wrapper for X-13ARIMA-SEATS

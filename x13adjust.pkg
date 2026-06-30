@@ -1,0 +1,15 @@
+v 0.1.0
+
+d x13adjust: Stata wrapper for U.S. Census Bureau X-13ARIMA-SEATS
+
+d x13adjust writes an X-13 specification file, runs the external
+
+d X-13ARIMA-SEATS executable, and imports the saved seasonal adjustment
+
+d components back into Stata. This first version supports one monthly or
+
+d quarterly series at a time.
+
+f x13adjust.ado
+f x13adjust.sthlp
+f x13adjust_example.do
